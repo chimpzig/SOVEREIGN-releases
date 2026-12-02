@@ -133,6 +133,10 @@ It also creates a **Citizen** role and **one role for every office** in your gov
 (President, Senator, Chief Justice …), handed out and taken back automatically as people gain
 and lose office.
 
+Every channel opens with a **guide from the bot**: what the channel is for, who may do what in
+it, and which commands to use. If your channels existed before the build, press **Post channel
+guides** to send the guides to them.
+
 **Citizenship is the verification system.** A new member sees only WELCOME. They apply with
 `/citizen apply`; when approved they get the Citizen role and the rest of the server opens.
 Suspend or revoke their citizenship and it closes again.
@@ -148,14 +152,32 @@ Suspend or revoke their citizenship and it closes again.
 > for both. Keep the bot's own role **near the top** of the role list so it can hand roles out.
 > Write your own rules in `#rules`: the bot only leaves a placeholder there.
 
-### 6 · Bring in citizens
+### 6 · Try it alone first
+
+A government needs people: a vote needs voters and a case needs two sides. Until your members
+arrive you can play every part yourself. Open **Citizenship → Testing alone**.
+
+| # | Do this |
+|---|---|
+| 1 | Press **Link my Discord account**. Type `/host link` in your server and enter the six-digit code. The bot now knows which member is the host |
+| 2 | Press **Add 5 test citizens**. They appear on the register marked `TEST` |
+| 3 | On **Government**, appoint test citizens to offices: a few to the legislature, one as a judge |
+| 4 | In Discord, type `/host as` and a name, for example `Avery`. Your commands are now Avery's |
+| 5 | Try it: `/bill propose`, `/bill openvote`, `/bill vote`. Switch with `/host as Blake` and vote again |
+| 6 | `/host stop` makes you yourself again. `/host status` shows who you are acting for |
+
+Only test citizens can be acted for, never a real member, and everything they do is recorded
+under their names. What they do is real inside that nation, so for experiments use a **second
+nation**: you can keep three.
+
+### 7 · Bring in citizens
 
 - Members type **`/citizen apply`** in Discord.
 - You approve them under **Citizenship**, or an office your constitution empowers approves
   them with `/citizen decide`.
 - Appoint people to offices under **Government**, or call an election under **Elections**.
 
-### 7 · Optional, when you want them
+### 8 · Optional, when you want them
 
 | Want | Go to |
 |---|---|
@@ -179,6 +201,7 @@ Everything players do happens in Discord. Type `/` and pick a command.
 | `/case` | File a case, submit evidence, set hearings, give rulings, appeal |
 | `/order` | Official orders of ministries and departments |
 | `/military` | Roster, service records, enlist, promote, assign, discharge |
+| `/host` | For the host only: link your account, act for test citizens |
 | `/balance` · `/pay` | Your money; pay another citizen |
 | `/treasury` | Public finances; pay from public funds; issue currency |
 | `/territory` | Regions, area, population, who governs them |
@@ -234,7 +257,7 @@ not update; download the new file instead.
 
 | | |
 |---|---|
-| Current build | [`v0.11.1-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v0.11.1-dev.1) |
+| Current build | [`v0.12.0-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v0.12.0-dev.1) |
 | Built | Government, constitution, elections, parties, legislation, economy, courts, departments, military, territories, diplomacy |
 | Not built | Businesses, loans and trade · coalitions and committees · an always-online hosted edition |
 | Not open | Purchasing. Licences will be a one-time US$5 when it opens |
