@@ -227,13 +227,14 @@ not update; download the new file instead.
 | A new member can see everything | They are looking at channels you made yourself. Move those into a SOVEREIGN category and sync permissions |
 | An approved citizen still sees only WELCOME | The bot was offline when they were approved. Press **Build server** again; it gives the role to every citizen |
 | A player is told no rule allows it | Their office has no power for that action. Amend the constitution, or do it yourself from the app |
+| "Updates: check failed" on 0.10 or 0.11.0 | Open **Software Updates**, set **Release channel** to **Development**, then **Check for updates**. Fixed from 0.11.1 |
 | Anything else | **System Logs** in the sidebar shows what happened. Tokens are removed from logs, so they are safe to share |
 
 ## ▍ Status
 
 | | |
 |---|---|
-| Current build | [`v0.11.0-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v0.11.0-dev.1) |
+| Current build | [`v0.11.1-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v0.11.1-dev.1) |
 | Built | Government, constitution, elections, parties, legislation, economy, courts, departments, military, territories, diplomacy |
 | Not built | Businesses, loans and trade · coalitions and committees · an always-online hosted edition |
 | Not open | Purchasing. Licences will be a one-time US$5 when it opens |
