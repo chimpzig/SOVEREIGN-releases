@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="SOVEREIGN — Government Simulation Engine, Desktop Edition">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="SOVEREIGN — Milsim Unit Console, Desktop Edition">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#15171A"/>
@@ -30,7 +30,7 @@
   <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#F1F0EB">
     <text x="312" y="128" font-size="15" font-weight="600" letter-spacing="5" fill="#7C96B5">CLASSIFICATION · PUBLIC RELEASE</text>
     <text x="308" y="204" font-size="76" font-weight="700" letter-spacing="22">SOVEREIGN</text>
-    <text x="312" y="250" font-size="19" letter-spacing="6" fill="#A5A8AE">GOVERNMENT SIMULATION ENGINE · DESKTOP EDITION</text>
+    <text x="312" y="250" font-size="19" letter-spacing="6" fill="#A5A8AE">MILSIM UNIT CONSOLE · DESKTOP EDITION</text>
   </g>
   <g font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="13" fill="#8D9097" letter-spacing="1.5">
     <text x="312" y="296">DOC-REL-0001</text>
