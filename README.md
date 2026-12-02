@@ -95,8 +95,8 @@ All of it can be changed later under **Settings**.
 
 ### 4 · Found your nation
 
-On the **Choose a nation** screen, create one: a name, an accent colour, your own name as host,
-and a starting government. You can keep up to three nations and pick which one is live each
+On the **Select a nation** screen press **Found a nation**. The wizard asks for a name, an accent
+colour, your own name as host, and a starting government. You can keep up to three nations and pick which one is live each
 time you launch.
 
 You are now inside. The left side is the whole state; the bar along the bottom shows the health
@@ -111,11 +111,11 @@ leaves your PC.
 |---|---|
 | 1 | Press **Open Developer Portal**, then **New Application**. Name it after your nation |
 | 2 | On the application's **Bot** page press **Reset Token** and copy it. Discord shows it once |
-| 3 | Back in SOVEREIGN, paste the token and **save**. It is encrypted on your computer and never shown again |
-| 4 | Press **Start bot**. The status turns to *online* |
+| 3 | Back in SOVEREIGN, paste the token and press **Save token**. It is encrypted on your computer and never shown again |
+| 4 | Press **Start**. The status turns to *online* |
 | 5 | Press **Invite to server**, choose your server in the browser, and approve |
-| 6 | In SOVEREIGN's **Servers** list, **authorise** that server |
-| 7 | Press **Build government channels** |
+| 6 | In SOVEREIGN's **Servers** list, press **Authorise** next to that server |
+| 7 | Under **Government channels**, press **Create channels** |
 
 Step 7 creates seven read-only channels the bot posts official notices into:
 
@@ -202,8 +202,8 @@ not update; download the new file instead.
 | "Windows protected your PC" | **More info → Run anyway**. Expected until the installer is signed |
 | Code refused | Copy the whole code, including `SVRN1.` and both dots. `SOVEREIGN-DEV` does not work in published builds |
 | Bot will not start | The token was copied incompletely or has been reset. Reset it again in the Developer Portal and paste the new one |
-| Slash commands do not appear | Make sure the server is **authorised** in the app, then wait a minute and restart Discord |
-| "Build government channels" fails | Give the bot's role **Manage Channels** |
+| Slash commands do not appear | Make sure the server shows **Authorised** in the app, then wait a minute and restart Discord |
+| **Create channels** fails | Give the bot's role **Manage Channels** |
 | The bot cannot give a role | Move the bot's role above that role in Server Settings → Roles |
 | A player is told no rule allows it | Their office has no power for that action. Amend the constitution, or do it yourself from the app |
 | Anything else | **System Logs** in the sidebar shows what happened. Tokens are removed from logs, so they are safe to share |
