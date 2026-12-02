@@ -115,19 +115,38 @@ leaves your PC.
 | 4 | Press **Start**. The status turns to *online* |
 | 5 | Press **Invite to server**, choose your server in the browser, and approve |
 | 6 | In SOVEREIGN's **Servers** list, press **Authorise** next to that server |
-| 7 | Under **Government channels**, press **Create channels** |
+| 7 | In the **Server** panel, press **Build server** |
 
-Step 7 creates seven read-only channels the bot posts official notices into:
+Step 7 builds the whole server for you. The panel shows exactly what it will make before you
+confirm:
 
-```
-#gazette   #legislature   #elections   #courts   #treasury   #citizenship   #audit-log
-```
+| Category | Channels | Who sees it |
+|---|---|---|
+| **WELCOME** | `#welcome` `#rules` `#apply` | Everyone |
+| **GOVERNMENT** | `#gazette` `#legislature` `#elections` `#courts` `#treasury` `#citizenship` `#audit-log` | Citizens |
+| **COMMUNITY** | `#general` `#media` `#off-topic` `#bot-commands` | Citizens |
+| **PUBLIC LIFE** | `#debate` `#campaigns` `#petitions` `#courtroom` `#press` | Citizens |
+| **OFFICES OF STATE** | `#cabinet` `#chamber-floor` `#judges-chambers` `#command` … one per branch | Whoever holds office in that branch |
+| **VOICE** | Public Square · Assembly Hall · Courtroom | Citizens |
+
+It also creates a **Citizen** role and **one role for every office** in your government
+(President, Senator, Chief Justice …), handed out and taken back automatically as people gain
+and lose office.
+
+**Citizenship is the verification system.** A new member sees only WELCOME. They apply with
+`/citizen apply`; when approved they get the Citizen role and the rest of the server opens.
+Suspend or revoke their citizenship and it closes again.
 
 > [!TIP]
+> **Build server never changes or deletes anything that already exists.** A role or channel with
+> the same name is adopted as it is. Channels you made yourself stay visible to whoever sees
+> them now. Press the button again after adding offices to create their roles.
+
+> [!NOTE]
 > The bot needs no privileged intents, so nothing has to be switched on in the Developer
-> Portal. In your server it needs **Manage Channels** (to build the channels) and
-> **Manage Roles** (only if you map offices to roles). Keep its role **above** any role you
-> want it to hand out.
+> Portal. In your server it needs **Manage Channels** and **Manage Roles**; the invite link asks
+> for both. Keep the bot's own role **near the top** of the role list so it can hand roles out.
+> Write your own rules in `#rules`: the bot only leaves a placeholder there.
 
 ### 6 · Bring in citizens
 
@@ -143,7 +162,7 @@ Step 7 creates seven read-only channels the bot posts official notices into:
 | Money | **Economy** → establish a currency, then **Treasury** → issue some |
 | Courts | **Government** → appoint a judge to a judicial institution |
 | A map | **Territories** → create a blank map and start painting |
-| Discord roles for offices | **Government** → map an office to an existing role |
+| Your own roles for offices | **Government** → map an office to a role you already have; the build then leaves that office alone |
 
 ## ▍ What your players can do
 
@@ -203,8 +222,10 @@ not update; download the new file instead.
 | Code refused | Copy the whole code, including `SVRN1.` and both dots. `SOVEREIGN-DEV` does not work in published builds |
 | Bot will not start | The token was copied incompletely or has been reset. Reset it again in the Developer Portal and paste the new one |
 | Slash commands do not appear | Make sure the server shows **Authorised** in the app, then wait a minute and restart Discord |
-| **Create channels** fails | Give the bot's role **Manage Channels** |
+| **Build server** fails | Give the bot's role **Manage Channels** and **Manage Roles** |
 | The bot cannot give a role | Move the bot's role above that role in Server Settings → Roles |
+| A new member can see everything | They are looking at channels you made yourself. Move those into a SOVEREIGN category and sync permissions |
+| An approved citizen still sees only WELCOME | The bot was offline when they were approved. Press **Build server** again; it gives the role to every citizen |
 | A player is told no rule allows it | Their office has no power for that action. Amend the constitution, or do it yourself from the app |
 | Anything else | **System Logs** in the sidebar shows what happened. Tokens are removed from logs, so they are safe to share |
 
@@ -212,7 +233,7 @@ not update; download the new file instead.
 
 | | |
 |---|---|
-| Current build | [`v0.10.0-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v0.10.0-dev.1) |
+| Current build | [`v0.11.0-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v0.11.0-dev.1) |
 | Built | Government, constitution, elections, parties, legislation, economy, courts, departments, military, territories, diplomacy |
 | Not built | Businesses, loans and trade · coalitions and committees · an always-online hosted edition |
 | Not open | Purchasing. Licences will be a one-time US$5 when it opens |
