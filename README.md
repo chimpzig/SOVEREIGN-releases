@@ -122,7 +122,7 @@ confirm:
 
 | Category | Channels | Who sees it |
 |---|---|---|
-| **WELCOME** | `#welcome` `#rules` `#apply` | Everyone |
+| **WELCOME** | `#welcome` `#laws` `#constitution` `#apply` | Everyone |
 | **GOVERNMENT** | `#gazette` `#legislature` `#elections` `#courts` `#treasury` `#citizenship` `#audit-log` | Citizens |
 | **COMMUNITY** | `#general` `#media` `#off-topic` `#bot-commands` | Citizens |
 | **PUBLIC LIFE** | `#debate` `#campaigns` `#petitions` `#courtroom` `#press` | Citizens |
@@ -150,7 +150,12 @@ Suspend or revoke their citizenship and it closes again.
 > The bot needs no privileged intents, so nothing has to be switched on in the Developer
 > Portal. In your server it needs **Manage Channels** and **Manage Roles**; the invite link asks
 > for both. Keep the bot's own role **near the top** of the role list so it can hand roles out.
-> Write your own rules in `#rules`: the bot only leaves a placeholder there.
+> **The rules write themselves.** SOVEREIGN posts the **basic law** in `#laws` (zero tolerance for
+> racism, slurs, hate speech and Nazi or other extremist ideology and imagery; respect; safe
+> content; no spam, raids or scams; Discord's rules; enforcement) and the **constitution**, article
+> by article, in `#constitution`. Change the basic law on the **Legislation** page: only you can.
+> No bill or court in the game can touch it. The bot publishes the rules; enforcing them is still
+> the job of you and your moderators.
 
 ### 6 · Try it alone first
 
@@ -202,6 +207,7 @@ Everything players do happens in Discord. Type `/` and pick a command.
 | `/order` | Official orders of ministries and departments |
 | `/military` | Roster, service records, enlist, promote, assign, discharge |
 | `/host` | For the host only: link your account, act for test citizens |
+| `/rules` | The basic law: the rules of the server |
 | `/balance` · `/pay` | Your money; pay another citizen |
 | `/treasury` | Public finances; pay from public funds; issue currency |
 | `/territory` | Regions, area, population, who governs them |
@@ -257,7 +263,7 @@ not update; download the new file instead.
 
 | | |
 |---|---|
-| Current build | [`v0.12.0-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v0.12.0-dev.1) |
+| Current build | [`v0.14.0-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v0.14.0-dev.1) |
 | Built | Government, constitution, elections, parties, legislation, economy, courts, departments, military, territories, diplomacy |
 | Not built | Businesses, loans and trade · coalitions and committees · an always-online hosted edition |
 | Not open | Purchasing. Licences will be a one-time US$5 when it opens |
