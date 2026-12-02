@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="SOVEREIGN — Government Simulation Engine, Desktop Edition">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#15171A"/>
+      <stop offset="1" stop-color="#0B0C0E"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#F1F0EB" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+  <rect x="24.5" y="24.5" width="1231" height="311" fill="none" stroke="#3A3D44"/>
+  <rect x="24" y="24" width="6" height="312" fill="#7C96B5"/>
+
+  <!-- Emblem: an octagonal seal with a column on a plinth -->
+  <g transform="translate(180 180)" fill="none" stroke="#F1F0EB" stroke-linejoin="miter">
+    <polygon points="-33,-80 33,-80 80,-33 80,33 33,80 -33,80 -80,33 -80,-33" stroke-width="3"/>
+    <polygon points="-26,-63 26,-63 63,-26 63,26 26,63 -26,63 -63,26 -63,-26" stroke-width="1" stroke-opacity="0.45"/>
+    <g fill="#F1F0EB" stroke="none">
+      <rect x="-30" y="-36" width="60" height="7"/>
+      <rect x="-22" y="-25" width="8" height="42"/>
+      <rect x="-4" y="-25" width="8" height="42"/>
+      <rect x="14" y="-25" width="8" height="42"/>
+      <rect x="-30" y="21" width="60" height="7"/>
+      <rect x="-36" y="31" width="72" height="6"/>
+    </g>
+  </g>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#F1F0EB">
+    <text x="312" y="128" font-size="15" font-weight="600" letter-spacing="5" fill="#7C96B5">CLASSIFICATION · PUBLIC RELEASE</text>
+    <text x="308" y="204" font-size="76" font-weight="700" letter-spacing="22">SOVEREIGN</text>
+    <text x="312" y="250" font-size="19" letter-spacing="6" fill="#A5A8AE">GOVERNMENT SIMULATION ENGINE · DESKTOP EDITION</text>
+  </g>
+  <g font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="13" fill="#8D9097" letter-spacing="1.5">
+    <text x="312" y="296">DOC-REL-0001</text>
+    <text x="1230" y="296" text-anchor="end">WINDOWS 10 / 11 · 64-BIT</text>
+  </g>
+</svg>
