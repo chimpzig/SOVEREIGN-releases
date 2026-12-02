@@ -49,6 +49,10 @@ All four stages of the rebuild are in. What it does:
 | ⬆️ | **Promotion** | `/promote` and `/demote`: roles, nickname and an announcement in one action |
 | 🧬 | **Sub-units and trainings** | Optional roles for squads and qualifications |
 | ⚖️ | **Strikes** | Permanent or temporary, each with a reason |
+| 📋 | **Promotion board** | `/recommend` a member; whoever can promote them approves with a button |
+| 🏅 | **Awards** | Your own medals, as roles, announced with a citation |
+| 🛫 | **Leave** | `/loa 2w` marks someone away; it ends on its own |
+| ⏰ | **Reminders** | Everyone signed up is pinged 15 minutes before an operation |
 | 🧩 | **Modules** | Switch off any part you do not use |
 | 🏗️ | **Server builder** | Makes the roles and channels, and posts your rules |
 | 🧾 | **Audit log** | Every action, and who took it |
@@ -101,8 +105,9 @@ All of it can be changed later under **Settings**.
 
 ### 4 · Set up your unit
 
-Type the unit's name, an optional motto, and pick the colour of its Discord notices. That is all.
-You start with ten ranks (E-1 to O-5), a **Recruiter** role that approves recruits, and a set of
+Type the unit's name, an optional motto, pick the colour of its Discord notices, and choose a
+**rank ladder template**: Standard, US Army, US Marine Corps, British Army, Fleet or Small unit.
+You also start with a **Recruiter** role that approves recruits, and a set of
 default server rules. Change any of it later under **Ranks**, **Powers** and **Unit Settings**.
 
 ### 5 · Connect Discord
@@ -167,6 +172,9 @@ server you always hold all of them.
 | `/op title when description? ping?` | Announces an event. `when` reads `in 2h`, `20:30` or `2026-12-24 20:30` | Top rank group |
 | `/opcancel number` | Cancels it | Top rank group |
 | `/promote member rank?` · `/demote` | One step, or to a named rank. Once per member per day by default | Top group, over the groups below it |
+| `/recommend member reason rank?` | Files a promotion request to `#promotion-board` | Anyone with a rank |
+| `/award member award citation?` | Gives an award, as a role | Top rank group |
+| `/loa length reason?` · `/loaend` | Go on leave (at most 26 weeks); return early | Any member, for themselves |
 | `/train member training` | Records a pass | Instructor role, top group |
 | `/strike member reason length?` | `length` such as `7d`; leave out for permanent | Disciplinary Officer role, top group |
 | `/pardon strike reason` | Removes a strike | Disciplinary Officer role, top group |
@@ -188,7 +196,8 @@ not update; download the new file instead.
 - **Development build.** It passes its automated tests, but the buttons, forms, announcements
   and nickname changes have **not yet been run in a real Discord server**. Expect rough edges and
   tell the developer what breaks.
-- **The bot is online only while the app is running** on your computer.
+- **The bot is online only while the app is running** on your computer. Operation reminders
+  and the end of a leave also happen only while it runs.
 - **Leaving is not noticed.** If a member leaves the server they stay on the roster until you
   discharge them. If they return, they must verify again.
 - **Not code-signed.** Windows warns on install.
@@ -212,8 +221,8 @@ not update; download the new file instead.
 
 | | |
 |---|---|
-| Current build | [`v1.2.0-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v1.2.0-dev.1) |
-| Built | Verification, ranks, powers, modules, server build · instances, operations · promotion, sub-units, trainings, strikes · the console interface |
+| Current build | [`v1.3.0-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v1.3.0-dev.1) |
+| Built | Verification, ranks, powers, modules, server build · instances, operations · promotion, sub-units, trainings, strikes · the console interface · templates, promotion board, leave, awards, reminders |
 | Not built | A rank that requires trainings · editing the words shown to members · noticing when someone leaves |
 | Not open | Purchasing. Licences will be a one-time US$5 when it opens |
 
