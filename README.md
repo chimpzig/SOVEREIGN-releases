@@ -18,6 +18,7 @@
   <a href="#-download"><b>Download</b></a> ·
   <a href="#-set-it-up-in-ten-minutes"><b>Setup</b></a> ·
   <a href="#-how-verification-works"><b>Verification</b></a> ·
+  <a href="#-commands"><b>Commands</b></a> ·
   <a href="#-read-this-before-you-rely-on-it"><b>Good to know</b></a> ·
   <a href="#-when-something-goes-wrong"><b>Help</b></a>
 </p>
@@ -35,7 +36,7 @@ A desktop app that runs a Discord bot for one milsim unit. The bot and its datab
 **your** computer. Members never install anything; they use buttons and commands in Discord.
 SOVEREIGN never logs in to VRChat.
 
-This is **stage 1 of 4**. What is in it today:
+All four stages of the rebuild are in. What it does:
 
 | | | |
 |---|---|---|
@@ -43,13 +44,21 @@ This is **stage 1 of 4**. What is in it today:
 | 🎖️ | **Ranks** | Your own ladder, in groups (Enlisted, Officer, or whatever you call them) |
 | 🏷️ | **Nicknames** | Set automatically: `VRChat name | E-1`, in a format you choose |
 | 🛡️ | **Powers** | You decide which roles may approve recruits |
+| 📡 | **Instances** | `/open rosebay` posts “Rosebay is up! Come join”, with your motto, ping and a Join button |
+| 🗓️ | **Operations** | Announce an event with a time and Sign up / Withdraw buttons |
+| ⬆️ | **Promotion** | `/promote` and `/demote`: roles, nickname and an announcement in one action |
+| 🧬 | **Sub-units and trainings** | Optional roles for squads and qualifications |
+| ⚖️ | **Strikes** | Permanent or temporary, each with a reason |
 | 🧩 | **Modules** | Switch off any part you do not use |
 | 🏗️ | **Server builder** | Makes the roles and channels, and posts your rules |
 | 🧾 | **Audit log** | Every action, and who took it |
 
-Coming in the next stages: **instance announcements** (`/open rosebay` → "Rosebay is up! Come
-join"), **operations with sign-up**, **promotion and demotion from Discord**, **trainings**,
-**strikes**, and a new black-and-white command-console interface.
+<p align="center">
+  <img src="assets/console.png" alt="The SOVEREIGN command console: a rotating wireframe of the unit, its structure as a network, the bot's status and the activity stream, in black and white" width="100%">
+</p>
+
+The interface is a strictly black-and-white command console. Nothing on it is decoration posing
+as data: every number, point and line is read live from your unit.
 
 ## ▍ Download
 
@@ -146,7 +155,26 @@ gets its roles and nickname. If something could not be done, the app says exactl
 > server and came back, verifies again like anyone else. The approver is shown their earlier
 > record (old rank, why they were discharged) and decides.
 
-Commands today: `/record` shows a member their own record, `/sovereign` shows the status.
+## ▍ Commands
+
+Each command needs the matching **power**, which you grant on the Powers page. As owner of the
+server you always hold all of them.
+
+| Command | What it does | Default holders |
+|---|---|---|
+| `/open name link? ping?` | Announces that an instance is up. `name` is a saved location or anything else | Top rank group |
+| `/close name` | Edits that announcement to closed | Top rank group |
+| `/op title when description? ping?` | Announces an event. `when` reads `in 2h`, `20:30` or `2026-12-24 20:30` | Top rank group |
+| `/opcancel number` | Cancels it | Top rank group |
+| `/promote member rank?` · `/demote` | One step, or to a named rank. Once per member per day by default | Top group, over the groups below it |
+| `/train member training` | Records a pass | Instructor role, top group |
+| `/strike member reason length?` | `length` such as `7d`; leave out for permanent | Disciplinary Officer role, top group |
+| `/pardon strike reason` | Removes a strike | Disciplinary Officer role, top group |
+| `/discharge member reason` | Removes a member from the unit | Nobody but you, until you grant it |
+| `/record member?` | Your own record; staff may read anyone's | Everyone |
+
+Only **vrchat.com** and **vrch.at** links are accepted for the Join button. Only you can promote
+your top rank group unless you grant that power to a role (a President, a Marshal).
 
 ## ▍ Updates
 
@@ -157,8 +185,8 @@ not update; download the new file instead.
 
 ## ▍ Read this before you rely on it
 
-- **Development build.** 1.0.0 passes its automated tests, but the new buttons, forms and
-  nickname changes have **not yet been run in a real Discord server**. Expect rough edges and
+- **Development build.** It passes its automated tests, but the buttons, forms, announcements
+  and nickname changes have **not yet been run in a real Discord server**. Expect rough edges and
   tell the developer what breaks.
 - **The bot is online only while the app is running** on your computer.
 - **Leaving is not noticed.** If a member leaves the server they stay on the roster until you
@@ -175,6 +203,8 @@ not update; download the new file instead.
 | The nickname was not set | Give the bot **Manage Nicknames** (invite it again). The server owner can never be renamed by a bot |
 | Buttons say "This server is not authorised" | On the Discord Bot page, press **Authorise** next to your server |
 | No Verify button in `#verify` | Discord Bot page → **Post rules and Verify button** |
+| `/open` says you lack the authority | Powers page → **Announce and ping** → grant it to that person's rank group or role |
+| A new rank, sub-unit or training has no role | Press **Verify and complete server** again; it adds what is missing |
 | The update does not arrive | Software Updates → Release channel → **Development**, then **Check for updates** |
 | Old channels from the government simulator remain | They are yours to delete; SOVEREIGN never deletes channels |
 
@@ -182,9 +212,9 @@ not update; download the new file instead.
 
 | | |
 |---|---|
-| Current build | [`v1.0.0-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v1.0.0-dev.1) |
-| Built | Unit setup, ranks, powers, modules, verification, nicknames, server build |
-| Next | Instance and operation announcements · promotion, trainings, strikes · the new interface |
+| Current build | [`v1.2.0-dev.1`](https://github.com/chimpzig/SOVEREIGN-releases/releases/tag/v1.2.0-dev.1) |
+| Built | Verification, ranks, powers, modules, server build · instances, operations · promotion, sub-units, trainings, strikes · the console interface |
+| Not built | A rank that requires trainings · editing the words shown to members · noticing when someone leaves |
 | Not open | Purchasing. Licences will be a one-time US$5 when it opens |
 
 <p align="center">
